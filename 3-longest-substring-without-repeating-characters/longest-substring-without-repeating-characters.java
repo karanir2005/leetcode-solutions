@@ -25,3 +25,5 @@ class Solution {
 
     }
 }
+
+//important thing is that l cannot go lower than current value because window only moves forward
